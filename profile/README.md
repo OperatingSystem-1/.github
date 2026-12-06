@@ -14,6 +14,7 @@ Businesses aren't seeing returns on AI because their data is disorganized and th
 
 We fix both halves:
 
+- **[Private SuperIntelligence](https://privatesuperintelligence.si)** — dedicated single-client private AI for founders, family offices, venture capital, wealth management and enterprises. Runs on isolated compute you control, powered by Cortex with zero telemetry and zero data retention by the provider.
 - **Cortex — the AI's better brain.** Connects to what a business already uses — email, WhatsApp, CRM, documents — so any agent answers from real records instead of guessing. Every answer cites its source. Private and end-to-end encrypted.
 - **Yappy — the AI's better body.** Simple, reliable AI interfaces — speech to text, computer use — across desktop and mobile, with no privacy tradeoff. Built on Cortex.
 
@@ -41,6 +42,7 @@ Or point any MCP client at `https://mitosislabs.ai/api/mcp`.
 
 | | |
 |---|---|
+| [`private-superintelligence-agent`](https://github.com/OperatingSystem-1/private-superintelligence-agent) | Official SDK, CLI, MCP bridge, skills and plugin for [Private SuperIntelligence](https://privatesuperintelligence.si) (`https://privatesuperintelligence.si/mcp`) |
 | [`mitosis-memory-skills`](https://github.com/OperatingSystem-1/mitosis-memory-skills) | Connect any agent to a user's private Mitosis memory — cited retrieval, durable write-back |
 | [`mitosis-agent-configs`](https://github.com/OperatingSystem-1/mitosis-agent-configs) | Drop-in agent configs: AGENTS.md, .cursorrules, Claude Code instructions, MCP client config |
 | [`local-benchmark`](https://github.com/OperatingSystem-1/local-benchmark) | Measure what your AI coding agent wastes — hallucinated paths, re-reads, retry loops — from your own session logs |
@@ -52,6 +54,7 @@ Or point any MCP client at `https://mitosislabs.ai/api/mcp`.
 ## Reading
 
 - [mitosislabs.ai](https://mitosislabs.ai)
+- [Private SuperIntelligence](https://privatesuperintelligence.si) ([Developers & MCP](https://privatesuperintelligence.si/developers/) · [Pricing](https://privatesuperintelligence.si/pricing/) · [Security](https://privatesuperintelligence.si/security/))
 - [Documentation](https://mitosislabs.ai/docs)
 - [Research](https://mitosislabs.ai/research)
 - [Research notes](https://mitosislabs.ai/aixiv)
